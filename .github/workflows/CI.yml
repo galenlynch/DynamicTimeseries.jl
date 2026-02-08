@@ -76,6 +76,6 @@ jobs:
         shell: julia --project=docs --color=yes {0}
         run: |
           using Documenter: DocMeta, doctest
-          using GLTimeseries
-          DocMeta.setdocmeta!(GLTimeseries, :DocTestSetup, :(using GLTimeseries); recursive=true)
-          doctest(GLTimeseries)
+          using DynamicTimeseries
+          DocMeta.setdocmeta!(DynamicTimeseries, :DocTestSetup, :(using DynamicTimeseries); recursive=true)
+          doctest(DynamicTimeseries)
